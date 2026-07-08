@@ -1,5 +1,5 @@
 // Points at your local FastAPI server. Change this when you deploy to production.
-const API_BASE = 'http://127.0.0.1:8000'
+const API_BASE = 'https://raraavis06-neuroreachv2.hf.space'
 
 async function handleResponse(res) {
   const data = await res.json()
